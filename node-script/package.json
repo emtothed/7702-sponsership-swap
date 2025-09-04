@@ -1,0 +1,22 @@
+{
+  "name": "script",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.13.1",
+  "dependencies": {
+    "@uniswap/v3-periphery": "^1.4.4",
+    "dotenv": "^17.2.1",
+    "ethers": "5.7.2",
+    "viem": "^2.33.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.1"
+  }
+}
